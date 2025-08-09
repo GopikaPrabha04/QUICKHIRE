@@ -1,0 +1,103 @@
+#body11 {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f9;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.container11 {
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  width: 400px;
+  background-color: white;
+}
+
+.heading11 {
+  color: #5a7f65;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+#jobForm11 {
+  display: flex;
+  flex-direction: column;
+}
+
+.name11,
+.email11,
+.phone11,
+.age11,
+.gender11,
+.password11 {
+  margin: 10px 0 5px;
+  color: black;
+  font-size: 16px;
+  display: block;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="number"],
+input[type="password"],
+input[type="confirmpassword"]
+select {
+  width:390px;
+  padding: 10px;
+  /* margin-bottom: 15px; */
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+select#gender1{
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  width:390px;
+  font-size: medium;
+}
+select {
+  width: 100%;
+}
+
+#submit11 {
+  background-color: #5a7f65;
+  color: white;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 16px;
+  margin-top: 10px;
+}
+
+#submit11:hover {
+  background-color: #4a6a54;
+  transform: scale(1.02);
+}
+
+.alreadyLogin1 {
+  color: black;
+  text-align: center;
+  margin-top: 15px;
+  margin-left: 80px;
+  text-decoration: underline;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.error-message {
+  color: red;
+  text-align: center;
+  margin-top: 10px;
+}
